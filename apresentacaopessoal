@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apresentação - Layanne Alves</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+header {
+    text-align: center;
+    padding: 60px 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cfd8dc;
+    margin-top: 10px;
+}
+
+.section {
+    margin: 60px 0;
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-left: 5px solid #00e5ff;
+    padding-left: 10px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.skill {
+    background: #00e5ff;
+    color: #000;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Layanne Alves</h1>
+    <p>Desenvolvedora em formação | Tecnologia & Sistemas</p>
+</header>
+
+<section class="section">
+    <h2>Sobre Mim</h2>
+    <div class="card">
+        <p>
+            Sou apaixonada por tecnologia e desenvolvimento de sistemas.
+            Estou construindo projetos em Python, JavaScript e banco de dados,
+            sempre buscando evoluir minhas habilidades e criar soluções organizadas,
+            funcionais e profissionais.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Habilidades</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Python</div>
+        <div class="skill">Banco de Dados</div>
+        <div class="skill">SQLite</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Projetos</h2>
+    <div class="card">
+        <p>✔ Sistema de Boletim Escolar</p>
+        <p>✔ Sistema de Diário de Classe</p>
+        <p>✔ Portal Escolar com Atividades</p>
+        <p>✔ Sistema de Vale Transporte</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Objetivo</h2>
+    <div class="card">
+        <p>
+            Busco oportunidades para crescer na área de desenvolvimento
+            e contribuir com projetos inovadores que impactem pessoas
+            e organizações.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Layanne Alves | Desenvolvedora em evolução
+</footer>
+
+</div>
+
+</body>
+</html>
